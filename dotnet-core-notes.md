@@ -1,0 +1,1 @@
+start command is ```dotnet run --project OpenShiftScheduler --urls="http://0.0.0.0:5001"```
