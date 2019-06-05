@@ -9,3 +9,5 @@ for nested appsettings variables in iis environment variables use :, example ```
 set asp.net iis environment by setting ASPNETCORE_ENVIRONMENT (example set this to Development)
 
 reading appsettings.json through injected IConfiguration object https://stackoverflow.com/questions/46940710/getting-value-from-appsettings-json-in-net-core
+
+set environment to production/development in visual studio using ```launchSettings.json``` file
